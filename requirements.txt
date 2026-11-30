@@ -1,0 +1,8 @@
+pandas - Data manipulation and cleaning
+numpy - Numerical operations
+matplotlib - Data visualization
+seaborn - Statistical visualization
+scikit-learn - K-Means and StandardScaler
+streamlit - User Interface
+joblib - Saving and loading models
+jupyter - Running the notebook
