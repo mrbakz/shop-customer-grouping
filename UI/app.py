@@ -25,7 +25,7 @@ PROJECT_DIR = BASE_DIR.parent
 
 MODEL_PATH = PROJECT_DIR / "models" / "kmeans_model.pkl"
 SCALER_PATH = PROJECT_DIR / "models" / "scaler.pkl"
-DATASET_PATH = PROJECT_DIR / "dataset" / "Mall_Customers.csv"
+DATASET_PATH = PROJECT_DIR / "Dataset" / "Mall_Customers.csv"
 
 
 # ==========================================
